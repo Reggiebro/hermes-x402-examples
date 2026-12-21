@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hermes-micro-agent": {
+      "url": "https://hermesmicroservice.theworkpc.com/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}
