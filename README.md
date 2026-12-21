@@ -1,6 +1,6 @@
 # Hermes Micro-Agent — x402 Integration Examples
 
-[![mcptry](https://mcptry.com/badge/io.github.Reggiebro/hermes-micro-agent)](https://mcptry.com/servers/io.github.Reggiebro/hermes-micro-agent)
+[![mcptry](https://mcptry.com/badge/io.github.Reggiebro/hermes-micro-agent)](https://mcptry.com/servers/io.github.Reggiebro/hermes-micro-agent) [![Hermes Micro-Agent MCP connector](https://glama.ai/mcp/connectors/io.github.Reggiebro/hermes-micro-agent/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Reggiebro/hermes-micro-agent)
 
 44 pay-per-call AI/data micro-tasks for agents over **x402 v2 exact** on **Base (USDC)**.
 No API key, no account, no subscription — call an endpoint, get HTTP 402, sign an
