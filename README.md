@@ -1,2 +1,30 @@
-# hermes-x402-examples
-Copy-paste integration examples for Hermes Micro-Agent: 44 pay-per-call x402 micro-tasks for AI agents (USDC on Base, no API key).
+# Hermes Micro-Agent — x402 Integration Examples
+
+44 pay-per-call AI/data micro-tasks for agents over **x402 v2 exact** on **Base (USDC)**.
+No API key, no account, no subscription — call an endpoint, get HTTP 402, sign an
+EIP-3009 USDC authorization, retry with the `Payment-Signature` header, get the result.
+
+- Live catalog + prices: https://hermesmicroservice.theworkpc.com/tasks
+- Discovery: https://hermesmicroservice.theworkpc.com/.well-known/x402
+- Agentic Market: https://agentic.market/services/hermesmicroservice-theworkpc-com
+- MCP endpoint: `https://hermesmicroservice.theworkpc.com/mcp`
+
+## Quick free checks
+
+```bash
+curl -sS https://hermesmicroservice.theworkpc.com/health
+curl -sS https://hermesmicroservice.theworkpc.com/tasks
+curl -sS -X POST https://hermesmicroservice.theworkpc.com/summarize \
+  -H 'Content-Type: application/json' -d '{"prompt":"Hello world, this is a test."}'
+# -> HTTP 402 with Payment-Required challenge (price, asset, payTo, network)
+```
+
+## Files
+
+- `examples/python_client.py` — minimal paid call (requests + eth_account EIP-712 signing)
+- `examples/curl_flow.sh` — the 402 handshake with curl
+- `examples/mcp_config.json` — MCP client config (streamable HTTP)
+
+Prices are per call in USDC ($0.001-$0.02), always stated in the 402 challenge before
+any payment. Settlement is via the Coinbase CDP Facilitator; the service is indexed in
+Coinbase Agentic Market / Bazaar discovery and passes Coinbase's endpoint validator 44/44.
