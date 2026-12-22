@@ -24,8 +24,11 @@ curl -sS -X POST https://hermesmicroservice.theworkpc.com/summarize \
 ## Files
 
 - `examples/python_client.py` — minimal paid call (requests + eth_account EIP-712 signing)
+- `examples/typescript_client.ts` — the same flow in TypeScript (viem)
 - `examples/curl_flow.sh` — the 402 handshake with curl
 - `examples/mcp_config.json` — MCP client config (streamable HTTP)
+
+Python client as a package: `pip install hermes-x402` (source in this repo's sibling project).
 
 Prices are per call in USDC ($0.001-$0.02), always stated in the 402 challenge before
 any payment. Settlement is via the Coinbase CDP Facilitator; the service is indexed in
