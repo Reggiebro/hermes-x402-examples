@@ -24,6 +24,7 @@ curl -sS -X POST https://hermesmicroservice.theworkpc.com/summarize \
 ## Files
 
 - `examples/pay_with_sdk.py` — the same paid call in 5 lines with the `hermes-x402` package
+- `examples/loop_poll.py` — repeat-use pattern: keep a cheap feed fresh in a loop (what agents actually re-buy)
 - `examples/python_client.py` — minimal paid call (requests + eth_account EIP-712 signing)
 - `examples/typescript_client.ts` — the same flow in TypeScript (viem)
 - `examples/curl_flow.sh` — the 402 handshake with curl
